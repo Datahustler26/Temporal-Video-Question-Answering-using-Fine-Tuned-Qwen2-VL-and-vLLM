@@ -1,0 +1,897 @@
+id,video,URL,question_type,topic,question,answer,prompt,target
+videomarathon_01383625,panda/26x6T2hOEVw.mp4,https://www.youtube.com/watch?v=26x6T2hOEVw,object/object-permanence/mc,object,"How does the position of the scissors change throughout the video?
+Options:
+A. They are used and then placed back on the table.
+B. They disappear from the scene without explanation.
+C. They are moved to a different table.
+D. They remain on the table the entire time.
+Answer by providing only the letter that indicates the correct option.",A.,"You are answering a video question.
+Question: How does the position of the scissors change throughout the video?
+Options:
+A. They are used and then placed back on the table.
+B. They disappear from the scene without explanation.
+C. They are moved to a different table.
+D. They remain on the table the entire time.
+Answer by providing only the letter that indicates the correct option.
+Answer with the correct option letter and the full option text.",A.
+videomarathon_02169725,activitynet/v_68kccxCgbys.mp4,https://www.youtube.com/watch?v=68kccxCgbys,action/action-localization/mc,action,"During which clip is the saxophonist actively playing the saxophone while the man speaks to the camera?
+Options:
+A. 03:20-03:37
+B. 02:40-03:10
+C. 01:40-02:10
+D. 02:20-02:50
+Kindly provide your reply using only the letter of the correct answer.",B.,"You are answering a video question.
+Question: During which clip is the saxophonist actively playing the saxophone while the man speaks to the camera?
+Options:
+A. 03:20-03:37
+B. 02:40-03:10
+C. 01:40-02:10
+D. 02:20-02:50
+Kindly provide your reply using only the letter of the correct answer.
+Answer with the correct option letter and the full option text.",B.
+videomarathon_01299715,ego4d/da57e430-cbfc-4ba4-86fd-b6dd2f28ed1a.mp4,https://ego4d-data.org/,object/object-reasoning/mc,object,"What is the man likely doing with the laptop on the coffee table?
+Options:
+A. Building a tower.
+B. Working or engaging in leisure.
+C. Playing a game.
+D. Watching a movie.
+Please answer by writing the letter and the corresponding full option.",B. Working or engaging in leisure.,"You are answering a video question.
+Question: What is the man likely doing with the laptop on the coffee table?
+Options:
+A. Building a tower.
+B. Working or engaging in leisure.
+C. Playing a game.
+D. Watching a movie.
+Please answer by writing the letter and the corresponding full option.
+Answer with the correct option letter and the full option text.",B. Working or engaging in leisure.
+videomarathon_00115150,ego4d/e791d26e-4c9a-42d2-a64c-9a2dcf9500a6.mp4,https://ego4d-data.org/,temporality/temporal-gap-estimation/mc,temporality,"How much time passes between the initial setup of the blocks and the players using a smartphone?
+Options:
+A. 1 minute
+B. 3 minutes
+C. 2 minutes
+D. 4 minutes
+Your reply should be solely the letter of the correct answer.",A.,"You are answering a video question.
+Question: How much time passes between the initial setup of the blocks and the players using a smartphone?
+Options:
+A. 1 minute
+B. 3 minutes
+C. 2 minutes
+D. 4 minutes
+Your reply should be solely the letter of the correct answer.
+Answer with the correct option letter and the full option text.",A.
+videomarathon_00931088,panda/Ae4TJIeTUbs.mp4,https://www.youtube.com/watch?v=Ae4TJIeTUbs,spatiality/spatial-perception/mc,spatiality,"What is the spatial arrangement of the tools and machinery in the workshop when the man is working on the grappling hook winch?
+Options:
+A. The tools and machinery are arranged in a straight line along the walls.
+B. The tools and machinery are scattered randomly around the room.
+C. The tools and machinery are neatly arranged on shelves and tables.
+D. The tools and machinery are positioned in a circular formation around the man.
+Please respond only with the letter that is the correct answer.",C.,"You are answering a video question.
+Question: What is the spatial arrangement of the tools and machinery in the workshop when the man is working on the grappling hook winch?
+Options:
+A. The tools and machinery are arranged in a straight line along the walls.
+B. The tools and machinery are scattered randomly around the room.
+C. The tools and machinery are neatly arranged on shelves and tables.
+D. The tools and machinery are positioned in a circular formation around the man.
+Please respond only with the letter that is the correct answer.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_03106387,panda/5zAbLh-zGBg.mp4,https://www.youtube.com/watch?v=5zAbLh-zGBg,event/event-sequencing/mc,event,"What were the steps followed by the player to build and explore the secret bookshelf base?
+Options:
+A. Interact with fireplace and green block, carve out secret base, navigate newly created base, interact with game interface.
+B. Discover secret bookshelf, use stone chisel to craft, navigate bookshelf maze, solve puzzles, build hidden compartments.
+C. Use stone chisel to craft items, build hidden passage, explore secret base, uncover hidden treasures.
+D. Select items from inventory, arrange colorful blocks, navigate pixelated environment, interact with tools, uncover hidden space.
+Kindly state your answer by giving the letter and the full option.","D. Select items from inventory, arrange colorful blocks, navigate pixelated environment, interact with tools, uncover hidden space.","You are answering a video question.
+Question: What were the steps followed by the player to build and explore the secret bookshelf base?
+Options:
+A. Interact with fireplace and green block, carve out secret base, navigate newly created base, interact with game interface.
+B. Discover secret bookshelf, use stone chisel to craft, navigate bookshelf maze, solve puzzles, build hidden compartments.
+C. Use stone chisel to craft items, build hidden passage, explore secret base, uncover hidden treasures.
+D. Select items from inventory, arrange colorful blocks, navigate pixelated environment, interact with tools, uncover hidden space.
+Kindly state your answer by giving the letter and the full option.
+Answer with the correct option letter and the full option text.","D. Select items from inventory, arrange colorful blocks, navigate pixelated environment, interact with tools, uncover hidden space."
+videomarathon_00411174,panda/wkboi344rcM.mp4,https://www.youtube.com/watch?v=wkboi344rcM,temporality/temporal-gap-estimation/mc,temporality,"How long after the man takes a selfie does he start riding again?
+Options:
+A. 20 minutes
+B. 10 minutes
+C. 15 minutes
+D. 5 minutes
+Your answer should consist of the letter and the corresponding full option.",D. 5 minutes,"You are answering a video question.
+Question: How long after the man takes a selfie does he start riding again?
+Options:
+A. 20 minutes
+B. 10 minutes
+C. 15 minutes
+D. 5 minutes
+Your answer should consist of the letter and the corresponding full option.
+Answer with the correct option letter and the full option text.",D. 5 minutes
+videomarathon_00119928,ego4d/fe452f9c-d389-4f2a-82e8-ee87d6ee94a9.mp4,https://ego4d-data.org/,temporality/temporal-gap-estimation/mc,temporality,"How long after the initial mixing does the kneading process begin?
+Options:
+A. After 10 minutes
+B. After 5 minutes
+C. After 1 minute
+D. Immediately
+Please respond by writing only the letter of the correct answer.",C.,"You are answering a video question.
+Question: How long after the initial mixing does the kneading process begin?
+Options:
+A. After 10 minutes
+B. After 5 minutes
+C. After 1 minute
+D. Immediately
+Please respond by writing only the letter of the correct answer.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_00879054,ego4d/dfc08fd1-c6e9-419d-9e4b-78f3ba049668.mp4,https://ego4d-data.org/,spatiality/spatial-reasoning/mc,spatiality,"What is the most likely location of the video based on the spatial description?
+Options:
+A. An urban street.
+B. A rural village.
+C. A mountain trail.
+D. A desert landscape.
+Please submit only the single letter that represents the correct answer.",A.,"You are answering a video question.
+Question: What is the most likely location of the video based on the spatial description?
+Options:
+A. An urban street.
+B. A rural village.
+C. A mountain trail.
+D. A desert landscape.
+Please submit only the single letter that represents the correct answer.
+Answer with the correct option letter and the full option text.",A.
+videomarathon_02846295,youcook2/u8mJfN9TBkY.mp4,https://www.youtube.com/watch?v=u8mJfN9TBkY,scene/scene-recognition/mc,scene,"Where does the video primarily take place?
+Options:
+A. In a kitchen.
+B. In a restaurant.
+C. In a garden.
+D. In a supermarket.
+Your response should be formatted as the letter followed by the full option.",A. In a kitchen.,"You are answering a video question.
+Question: Where does the video primarily take place?
+Options:
+A. In a kitchen.
+B. In a restaurant.
+C. In a garden.
+D. In a supermarket.
+Your response should be formatted as the letter followed by the full option.
+Answer with the correct option letter and the full option text.",A. In a kitchen.
+videomarathon_03122253,panda/E906Y4DNtEc.mp4,https://www.youtube.com/watch?v=E906Y4DNtEc,event/event-sequencing/mc,event,"In what order does the man demonstrate the features of the DynaBlend Glass Blender?
+Options:
+A. Introduction of the blender, step-by-step smoothie preparation, demonstration of the suction lid, comparative demonstration of blenders, detailed instructions for smoothie and soup preparation.
+B. Step-by-step smoothie preparation, comparative demonstration of blenders, introduction of the blender, demonstration of the suction lid, detailed instructions for smoothie and soup preparation.
+C. Demonstration of the suction lid, introduction of the blender, step-by-step smoothie preparation, comparative demonstration of blenders, detailed instructions for smoothie and soup preparation.
+D. Introduction of the blender, demonstration of the suction lid, step-by-step smoothie preparation, comparative demonstration of blenders, detailed instructions for smoothie and soup preparation.
+Answer by writing the letter followed by the full option without abbreviation.","A. Introduction of the blender, step-by-step smoothie preparation, demonstration of the suction lid, comparative demonstration of blenders, detailed instructions for smoothie and soup preparation.","You are answering a video question.
+Question: In what order does the man demonstrate the features of the DynaBlend Glass Blender?
+Options:
+A. Introduction of the blender, step-by-step smoothie preparation, demonstration of the suction lid, comparative demonstration of blenders, detailed instructions for smoothie and soup preparation.
+B. Step-by-step smoothie preparation, comparative demonstration of blenders, introduction of the blender, demonstration of the suction lid, detailed instructions for smoothie and soup preparation.
+C. Demonstration of the suction lid, introduction of the blender, step-by-step smoothie preparation, comparative demonstration of blenders, detailed instructions for smoothie and soup preparation.
+D. Introduction of the blender, demonstration of the suction lid, step-by-step smoothie preparation, comparative demonstration of blenders, detailed instructions for smoothie and soup preparation.
+Answer by writing the letter followed by the full option without abbreviation.
+Answer with the correct option letter and the full option text.","A. Introduction of the blender, step-by-step smoothie preparation, demonstration of the suction lid, comparative demonstration of blenders, detailed instructions for smoothie and soup preparation."
+videomarathon_01309747,ego4d/f3e0b243-eb8c-4b15-8a18-3753bc6bb3b5.mp4,https://ego4d-data.org/,object/object-reasoning/mc,object,"Why is the black coffee maker placed on the kitchen counter?
+Options:
+A. To brew coffee during the meal preparation
+B. To store coffee beans
+C. For decoration
+D. To clean the coffee maker
+Answer using the letter and the entire corresponding option.",A. To brew coffee during the meal preparation,"You are answering a video question.
+Question: Why is the black coffee maker placed on the kitchen counter?
+Options:
+A. To brew coffee during the meal preparation
+B. To store coffee beans
+C. For decoration
+D. To clean the coffee maker
+Answer using the letter and the entire corresponding option.
+Answer with the correct option letter and the full option text.",A. To brew coffee during the meal preparation
+videomarathon_00381236,panda/f8PMv8aeiWQ.mp4,https://www.youtube.com/watch?v=f8PMv8aeiWQ,temporality/duration-perception/mc,temporality,"What activity in the video seems to be the longest?
+Options:
+A. Washing clothes in a residential area.
+B. Participating in a street parade.
+C. Relaxing at a beach sunset.
+D. Observing wildlife during a safari.
+Only the letter corresponding to the correct answer is needed in your response.",D.,"You are answering a video question.
+Question: What activity in the video seems to be the longest?
+Options:
+A. Washing clothes in a residential area.
+B. Participating in a street parade.
+C. Relaxing at a beach sunset.
+D. Observing wildlife during a safari.
+Only the letter corresponding to the correct answer is needed in your response.
+Answer with the correct option letter and the full option text.",D.
+videomarathon_02482876,panda/rmXr0XUjGWk.mp4,https://www.youtube.com/watch?v=rmXr0XUjGWk,action/action-reasoning/mc,action,"Why does the family fly a kite on the beach?
+Options:
+A. To participate in a competition
+B. To practice for a kite festival
+C. To enjoy a family activity
+D. To scare away the birds
+Please use only the letter indicating the correct answer in your response.",C.,"You are answering a video question.
+Question: Why does the family fly a kite on the beach?
+Options:
+A. To participate in a competition
+B. To practice for a kite festival
+C. To enjoy a family activity
+D. To scare away the birds
+Please use only the letter indicating the correct answer in your response.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_01618393,panda/ctU0FWbutHs.mp4,https://www.youtube.com/watch?v=ctU0FWbutHs,object/object-recognition/mc,object,"What is the primary programming language displayed in the code editor throughout the video?
+Options:
+A. PHP
+B. JavaScript
+C. Python
+D. Ruby
+Please answer by writing the letter and the corresponding full option.",A. PHP,"You are answering a video question.
+Question: What is the primary programming language displayed in the code editor throughout the video?
+Options:
+A. PHP
+B. JavaScript
+C. Python
+D. Ruby
+Please answer by writing the letter and the corresponding full option.
+Answer with the correct option letter and the full option text.",A. PHP
+videomarathon_02427299,panda/PD-Btp2Daf0.mp4,https://www.youtube.com/watch?v=PD-Btp2Daf0,action/action-reasoning/mc,action,"Why does the boy fly the drone in the grassy field?
+Options:
+A. To capture aerial footage of the landscape
+B. To locate a lost object
+C. To practice his drone flying skills
+D. To entertain his friends
+Your answer should be limited to just the letter indicating the correct answer.",A.,"You are answering a video question.
+Question: Why does the boy fly the drone in the grassy field?
+Options:
+A. To capture aerial footage of the landscape
+B. To locate a lost object
+C. To practice his drone flying skills
+D. To entertain his friends
+Your answer should be limited to just the letter indicating the correct answer.
+Answer with the correct option letter and the full option text.",A.
+videomarathon_00056297,ego4d/38802829-2f8b-4023-b00e-23c00570b820.mp4,https://ego4d-data.org/,temporality/duration-perception/mc,temporality,"Does the person spend more time cutting or assembling the craft project?
+Options:
+A. Both activities took the same amount of time.
+B. Assembling took longer.
+C. Cutting took longer.
+D. Neither activity was timed.
+Provide your response by writing the letter along with the corresponding full option.",B. Assembling took longer.,"You are answering a video question.
+Question: Does the person spend more time cutting or assembling the craft project?
+Options:
+A. Both activities took the same amount of time.
+B. Assembling took longer.
+C. Cutting took longer.
+D. Neither activity was timed.
+Provide your response by writing the letter along with the corresponding full option.
+Answer with the correct option letter and the full option text.",B. Assembling took longer.
+videomarathon_01517096,panda/HlcYuVHTqvg.mp4,https://www.youtube.com/watch?v=HlcYuVHTqvg,object/object-permanence/mc,object,"What happens to the 'JULIAN ILETT' flashlight during the demonstration?
+Options:
+A. It is discarded early in the video.
+B. It disappears and reappears multiple times.
+C. It remains on the cutting mat and is used for illumination.
+D. It is used as a tool to adjust the battery checker.
+Please answer with nothing but the letter for the correct option.",C.,"You are answering a video question.
+Question: What happens to the 'JULIAN ILETT' flashlight during the demonstration?
+Options:
+A. It is discarded early in the video.
+B. It disappears and reappears multiple times.
+C. It remains on the cutting mat and is used for illumination.
+D. It is used as a tool to adjust the battery checker.
+Please answer with nothing but the letter for the correct option.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_01528814,panda/K2iJ70a48cg.mp4,https://www.youtube.com/watch?v=K2iJ70a48cg,object/object-permanence/mc,object,"How does the woman's interaction with the jar of cookies change from 03:40-04:10 to 04:00-04:30?
+Options:
+A. She moves from holding it to throwing it away
+B. She moves from examining it to holding it in front of the camera
+C. She moves from holding it to putting it down
+D. She moves from holding it to sharing it with others
+Please use only the letter indicating the correct answer in your response.",B.,"You are answering a video question.
+Question: How does the woman's interaction with the jar of cookies change from 03:40-04:10 to 04:00-04:30?
+Options:
+A. She moves from holding it to throwing it away
+B. She moves from examining it to holding it in front of the camera
+C. She moves from holding it to putting it down
+D. She moves from holding it to sharing it with others
+Please use only the letter indicating the correct answer in your response.
+Answer with the correct option letter and the full option text.",B.
+videomarathon_00851749,ego4d/20bdff17-7831-4982-a4d2-705697c49b42.mp4,https://ego4d-data.org/,spatiality/spatial-reasoning/mc,spatiality,"In what type of environment is the video most likely set?
+Options:
+A. Cafeteria kitchen
+B. Outdoor kitchen
+C. Home kitchen
+D. Professional restaurant kitchen
+Only the letter corresponding to the correct answer is needed in your response.",C.,"You are answering a video question.
+Question: In what type of environment is the video most likely set?
+Options:
+A. Cafeteria kitchen
+B. Outdoor kitchen
+C. Home kitchen
+D. Professional restaurant kitchen
+Only the letter corresponding to the correct answer is needed in your response.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_01300855,ego4d/e101c11a-e43f-48b3-b344-ccbf798a30d5.mp4,https://ego4d-data.org/,object/object-permanence/mc,object,"How does the position of the water bottle change throughout the video?
+Options:
+A. It moves from the left to the right side
+B. It remains on the left side of the table
+C. It is absent in the beginning and appears later
+D. It is knocked over and spills
+Please submit only the letter that marks the correct answer.",B.,"You are answering a video question.
+Question: How does the position of the water bottle change throughout the video?
+Options:
+A. It moves from the left to the right side
+B. It remains on the left side of the table
+C. It is absent in the beginning and appears later
+D. It is knocked over and spills
+Please submit only the letter that marks the correct answer.
+Answer with the correct option letter and the full option text.",B.
+videomarathon_00122276,ego4d/f77f437c-4e60-43ef-a5e1-ce3881409455.mp4,https://ego4d-data.org/,temporality/temporal-perception/mc,temporality,"Where does the man first interact with the camera?
+Options:
+A. In the living room
+B. In the office
+C. In the break room
+D. In the kitchen
+Provide your response by specifying the letter followed by the entire option.",B. In the office,"You are answering a video question.
+Question: Where does the man first interact with the camera?
+Options:
+A. In the living room
+B. In the office
+C. In the break room
+D. In the kitchen
+Provide your response by specifying the letter followed by the entire option.
+Answer with the correct option letter and the full option text.",B. In the office
+videomarathon_01652943,panda/uuNUMH9ub_4.mp4,https://www.youtube.com/watch?v=uuNUMH9ub_4,object/object-interaction/mc,object,"How does JanB apply the mica flakes onto the gold sheet?
+Options:
+A. She sprinkles them by hand.
+B. She uses tweezers to place them.
+C. She uses a brush to spread them.
+D. She pours them from a container.
+Submit your response by listing the letter and the full option.",B. She uses tweezers to place them.,"You are answering a video question.
+Question: How does JanB apply the mica flakes onto the gold sheet?
+Options:
+A. She sprinkles them by hand.
+B. She uses tweezers to place them.
+C. She uses a brush to spread them.
+D. She pours them from a container.
+Submit your response by listing the letter and the full option.
+Answer with the correct option letter and the full option text.",B. She uses tweezers to place them.
+videomarathon_00003045,activitynet/v_7GOPv-XegSc.mp4,https://www.youtube.com/watch?v=7GOPv-XegSc,temporality/temporal-perception/mc,temporality,"What is the first 30 seconds of the video about?
+Options:
+A. A woman discussing natural disasters with a man.
+B. A woman addressing the camera while a man listens.
+C. A man offering legal services in a community setting.
+D. A man and woman working together to clean up after a flood.
+Please write your answer as the letter and its corresponding full option.",B. A woman addressing the camera while a man listens.,"You are answering a video question.
+Question: What is the first 30 seconds of the video about?
+Options:
+A. A woman discussing natural disasters with a man.
+B. A woman addressing the camera while a man listens.
+C. A man offering legal services in a community setting.
+D. A man and woman working together to clean up after a flood.
+Please write your answer as the letter and its corresponding full option.
+Answer with the correct option letter and the full option text.",B. A woman addressing the camera while a man listens.
+videomarathon_02859635,panda/AMVySYDIfbU.mp4,https://www.youtube.com/watch?v=AMVySYDIfbU,scene/scene-recognition/mc,scene,"What is the primary setting of the initial scene in the video?
+Options:
+A. A crowded city street.
+B. A scenic mountain road.
+C. A busy highway.
+D. An underground parking garage.
+Please use only the letter indicating the correct answer in your response.",D.,"You are answering a video question.
+Question: What is the primary setting of the initial scene in the video?
+Options:
+A. A crowded city street.
+B. A scenic mountain road.
+C. A busy highway.
+D. An underground parking garage.
+Please use only the letter indicating the correct answer in your response.
+Answer with the correct option letter and the full option text.",D.
+videomarathon_01217796,ego4d/174287de-5a00-4ec7-9ed9-ad4e4a4cb229.mp4,https://ego4d-data.org/,object/object-interaction/mc,object,"How does the person interact with the metal cage in the clip from 06:20-06:50?
+Options:
+A. They are welding it.
+B. They are painting it.
+C. They are dismantling it.
+D. They are removing debris from it.
+Kindly respond with only the single letter that identifies the correct answer.",B.,"You are answering a video question.
+Question: How does the person interact with the metal cage in the clip from 06:20-06:50?
+Options:
+A. They are welding it.
+B. They are painting it.
+C. They are dismantling it.
+D. They are removing debris from it.
+Kindly respond with only the single letter that identifies the correct answer.
+Answer with the correct option letter and the full option text.",B.
+videomarathon_00243284,panda/B6i1To2E9T0.mp4,https://www.youtube.com/watch?v=B6i1To2E9T0,temporality/temporal-perception/mc,temporality,"What is the initial focus of the video?
+Options:
+A. A man being served a drink in a bar.
+B. A group of colleagues discussing in an office.
+C. A man receiving a haircut.
+D. A family having dinner together.
+Your reply should be solely the letter of the correct answer.",A.,"You are answering a video question.
+Question: What is the initial focus of the video?
+Options:
+A. A man being served a drink in a bar.
+B. A group of colleagues discussing in an office.
+C. A man receiving a haircut.
+D. A family having dinner together.
+Your reply should be solely the letter of the correct answer.
+Answer with the correct option letter and the full option text.",A.
+videomarathon_01651166,panda/tex44nCmFw8.mp4,https://www.youtube.com/watch?v=tex44nCmFw8,object/object-reasoning/mc,object,"What is the purpose of the chef folding the dough repeatedly?
+Options:
+A. To create layers in the dough
+B. To speed up the baking process
+C. To add air to the dough
+D. To make the dough softer
+Respond by first mentioning the letter and then stating the complete option.",A. To create layers in the dough,"You are answering a video question.
+Question: What is the purpose of the chef folding the dough repeatedly?
+Options:
+A. To create layers in the dough
+B. To speed up the baking process
+C. To add air to the dough
+D. To make the dough softer
+Respond by first mentioning the letter and then stating the complete option.
+Answer with the correct option letter and the full option text.",A. To create layers in the dough
+videomarathon_02238205,ego4d/adc5e5c5-29f0-42fb-8996-db55593d3906.mp4,https://ego4d-data.org/,action/action-recognition/mc,action,"How does the artist change colors during the painting process?
+Options:
+A. By applying only one color throughout the process.
+B. By mixing paints on the pottery piece.
+C. By dipping the brush into different paint containers.
+D. By using the same brush without cleaning it.
+Your reply should be solely the letter of the correct answer.",C.,"You are answering a video question.
+Question: How does the artist change colors during the painting process?
+Options:
+A. By applying only one color throughout the process.
+B. By mixing paints on the pottery piece.
+C. By dipping the brush into different paint containers.
+D. By using the same brush without cleaning it.
+Your reply should be solely the letter of the correct answer.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_02376477,panda/E35krLr44p4.mp4,https://www.youtube.com/watch?v=E35krLr44p4,action/action-sequence/mc,action,"After the player characters enter the maze, what is the next action they typically perform?
+Options:
+A. Attacking enemies
+B. Navigating the maze
+C. Avoiding obstacles
+D. Casting spells
+Please answer with just the letter of the correct choice.",A.,"You are answering a video question.
+Question: After the player characters enter the maze, what is the next action they typically perform?
+Options:
+A. Attacking enemies
+B. Navigating the maze
+C. Avoiding obstacles
+D. Casting spells
+Please answer with just the letter of the correct choice.
+Answer with the correct option letter and the full option text.",A.
+videomarathon_01231538,ego4d/3892ef7f-ec76-459c-9db5-32051ea2c7bc.mp4,https://ego4d-data.org/,object/object-existence/mc,object,"Is a printer present in the workspace?
+Options:
+A. Yes
+B. No
+Respond by first mentioning the letter and then stating the complete option.",B. No,"You are answering a video question.
+Question: Is a printer present in the workspace?
+Options:
+A. Yes
+B. No
+Respond by first mentioning the letter and then stating the complete option.
+Answer with the correct option letter and the full option text.",B. No
+videomarathon_02469022,panda/gJoaapEPt8E.mp4,https://www.youtube.com/watch?v=gJoaapEPt8E,action/action-localization/mc,action,"At what time does the person start using a toothpick to apply the rust effect?
+Options:
+A. 02:20-02:50
+B. 04:20-04:50
+C. 03:20-03:50
+D. 05:20-05:50
+Please provide your answer by stating the letter followed by the full option.",A. 02:20-02:50,"You are answering a video question.
+Question: At what time does the person start using a toothpick to apply the rust effect?
+Options:
+A. 02:20-02:50
+B. 04:20-04:50
+C. 03:20-03:50
+D. 05:20-05:50
+Please provide your answer by stating the letter followed by the full option.
+Answer with the correct option letter and the full option text.",A. 02:20-02:50
+videomarathon_02390029,panda/G6zUtMVoYUU.mp4,https://www.youtube.com/watch?v=G6zUtMVoYUU,action/action-localization/mc,action,"In which clip is the surfer seen performing a jump over the wave?
+Options:
+A. 05:00-05:30
+B. 02:00-02:30
+C. 03:40-04:10
+D. 01:40-02:10
+Kindly state your answer by giving the letter and the full option.",B. 02:00-02:30,"You are answering a video question.
+Question: In which clip is the surfer seen performing a jump over the wave?
+Options:
+A. 05:00-05:30
+B. 02:00-02:30
+C. 03:40-04:10
+D. 01:40-02:10
+Kindly state your answer by giving the letter and the full option.
+Answer with the correct option letter and the full option text.",B. 02:00-02:30
+videomarathon_00233417,panda/9IyvECp6cXY.mp4,https://www.youtube.com/watch?v=9IyvECp6cXY,temporality/temporal-order/mc,temporality,"What is the correct sequence of events in the video?
+Options:
+A. Adding pasta to the pot, mixing ingredients, baking the dish, serving.
+B. Mixing ingredients, adding pasta to the pot, baking the dish, serving.
+C. Baking the dish, mixing ingredients, serving, adding pasta to the pot.
+D. Serving, mixing ingredients, adding pasta to the pot, baking the dish.
+Your answer should consist of the letter and the corresponding full option.","B. Mixing ingredients, adding pasta to the pot, baking the dish, serving.","You are answering a video question.
+Question: What is the correct sequence of events in the video?
+Options:
+A. Adding pasta to the pot, mixing ingredients, baking the dish, serving.
+B. Mixing ingredients, adding pasta to the pot, baking the dish, serving.
+C. Baking the dish, mixing ingredients, serving, adding pasta to the pot.
+D. Serving, mixing ingredients, adding pasta to the pot, baking the dish.
+Your answer should consist of the letter and the corresponding full option.
+Answer with the correct option letter and the full option text.","B. Mixing ingredients, adding pasta to the pot, baking the dish, serving."
+videomarathon_02387381,panda/GHEYJEJAigI.mp4,https://www.youtube.com/watch?v=GHEYJEJAigI,action/action-reasoning/mc,action,"Why does the man assist the child in building the Lego set in the clip from 01:20-01:50?
+Options:
+A. To complete the set quickly
+B. To take over the building process
+C. To demonstrate his own skills
+D. To teach the child how to assemble the set
+Answer by stating solely the letter of the correct answer.",D.,"You are answering a video question.
+Question: Why does the man assist the child in building the Lego set in the clip from 01:20-01:50?
+Options:
+A. To complete the set quickly
+B. To take over the building process
+C. To demonstrate his own skills
+D. To teach the child how to assemble the set
+Answer by stating solely the letter of the correct answer.
+Answer with the correct option letter and the full option text.",D.
+videomarathon_00015211,activitynet/v_Tm7N2HU4noQ.mp4,https://www.youtube.com/watch?v=Tm7N2HU4noQ,temporality/duration-perception/mc,temporality,"Which activity took up more time in the video: the casual basketball game or the advanced dribbling demonstration?
+Options:
+A. Both activities took the same amount of time
+B. The casual basketball game took up more time
+C. The casual basketball game was not shown
+D. The advanced dribbling demonstration took up more time
+Your response should be formatted as the letter followed by the full option.",B. The casual basketball game took up more time,"You are answering a video question.
+Question: Which activity took up more time in the video: the casual basketball game or the advanced dribbling demonstration?
+Options:
+A. Both activities took the same amount of time
+B. The casual basketball game took up more time
+C. The casual basketball game was not shown
+D. The advanced dribbling demonstration took up more time
+Your response should be formatted as the letter followed by the full option.
+Answer with the correct option letter and the full option text.",B. The casual basketball game took up more time
+videomarathon_02199621,ego4d/1f65c1a4-00a1-49fb-a7bf-91b70c606316.mp4,https://ego4d-data.org/,action/action-recognition/mc,action,"What is the person doing in the first clip?
+Options:
+A. Cleaning the sink
+B. Washing vegetables
+C. Preparing dough
+D. Washing rice
+Kindly provide your answer using only the letter that marks the correct option.",D.,"You are answering a video question.
+Question: What is the person doing in the first clip?
+Options:
+A. Cleaning the sink
+B. Washing vegetables
+C. Preparing dough
+D. Washing rice
+Kindly provide your answer using only the letter that marks the correct option.
+Answer with the correct option letter and the full option text.",D.
+videomarathon_01302833,ego4d/e78057f8-ce0f-47ea-87e4-ee6a8dcd7550.mp4,https://ego4d-data.org/,object/object-permanence/mc,object,"How does the position of the vacuum cleaner change in the 12th clip?
+Options:
+A. It is carried to another room
+B. It is hung on a hook
+C. It is placed on the floor
+D. It is stored in a closet
+Please write your answer as the letter and its corresponding full option.",C. It is placed on the floor,"You are answering a video question.
+Question: How does the position of the vacuum cleaner change in the 12th clip?
+Options:
+A. It is carried to another room
+B. It is hung on a hook
+C. It is placed on the floor
+D. It is stored in a closet
+Please write your answer as the letter and its corresponding full option.
+Answer with the correct option letter and the full option text.",C. It is placed on the floor
+videomarathon_00984763,panda/_nX11h0e7s4.mp4,https://www.youtube.com/watch?v=_nX11h0e7s4,spatiality/spatial-reasoning/mc,spatiality,"What most likely is the purpose of the room where the man is seated?
+Options:
+A. A professional office environment.
+B. A personal workspace with thematic decorations.
+C. A classroom setting.
+D. A retail store display area.
+Please answer with just the letter denoting the correct answer.",B.,"You are answering a video question.
+Question: What most likely is the purpose of the room where the man is seated?
+Options:
+A. A professional office environment.
+B. A personal workspace with thematic decorations.
+C. A classroom setting.
+D. A retail store display area.
+Please answer with just the letter denoting the correct answer.
+Answer with the correct option letter and the full option text.",B.
+videomarathon_02386044,panda/FhPmhtbH-Os.mp4,https://www.youtube.com/watch?v=FhPmhtbH-Os,action/action-sequence/mc,action,"What is the sequence of the woman's gestures during the interview?
+Options:
+A. Touches face, adjusts saree, speaks
+B. Laughs, claps, gestures with hands
+C. Adjusts saree, claps, touches face
+D. Speaks, gestures with hands, adjusts necklace
+Indicate your choice by stating the letter and the full option.","D. Speaks, gestures with hands, adjusts necklace","You are answering a video question.
+Question: What is the sequence of the woman's gestures during the interview?
+Options:
+A. Touches face, adjusts saree, speaks
+B. Laughs, claps, gestures with hands
+C. Adjusts saree, claps, touches face
+D. Speaks, gestures with hands, adjusts necklace
+Indicate your choice by stating the letter and the full option.
+Answer with the correct option letter and the full option text.","D. Speaks, gestures with hands, adjusts necklace"
+videomarathon_02419705,panda/MKLZlOwuZMc.mp4,https://www.youtube.com/watch?v=MKLZlOwuZMc,action/action-reasoning/mc,action,"Why does the man gesture animatedly while speaking?
+Options:
+A. To adjust the robot's settings.
+B. To emphasize points during his speech.
+C. To demonstrate the robot's movement.
+D. To activate the robot's voice recognition.
+Kindly provide your reply using only the letter of the correct answer.",B.,"You are answering a video question.
+Question: Why does the man gesture animatedly while speaking?
+Options:
+A. To adjust the robot's settings.
+B. To emphasize points during his speech.
+C. To demonstrate the robot's movement.
+D. To activate the robot's voice recognition.
+Kindly provide your reply using only the letter of the correct answer.
+Answer with the correct option letter and the full option text.",B.
+videomarathon_01643747,panda/m-ZGESyDpm8.mp4,https://www.youtube.com/watch?v=m-ZGESyDpm8,object/object-existence/mc,object,"Does the kitchen contain patterned cushions?
+Options:
+A. Yes, they are mentioned on the couch.
+B. Yes, but they are only briefly visible.
+C. No, the cushions are plain and unpatterned.
+D. No, there are no cushions in the kitchen.
+Kindly respond with only the single letter that identifies the correct answer.",A.,"You are answering a video question.
+Question: Does the kitchen contain patterned cushions?
+Options:
+A. Yes, they are mentioned on the couch.
+B. Yes, but they are only briefly visible.
+C. No, the cushions are plain and unpatterned.
+D. No, there are no cushions in the kitchen.
+Kindly respond with only the single letter that identifies the correct answer.
+Answer with the correct option letter and the full option text.",A.
+videomarathon_01576751,panda/QgjstGVgn0U.mp4,https://www.youtube.com/watch?v=QgjstGVgn0U,object/object-interaction/mc,object,"How does the shark character interact with the small robot?
+Options:
+A. It chases the robot aggressively.
+B. It ignores the robot completely.
+C. It destroys the robot.
+D. It playfully interacts with the robot.
+Please answer with nothing but the letter for the correct option.",D.,"You are answering a video question.
+Question: How does the shark character interact with the small robot?
+Options:
+A. It chases the robot aggressively.
+B. It ignores the robot completely.
+C. It destroys the robot.
+D. It playfully interacts with the robot.
+Please answer with nothing but the letter for the correct option.
+Answer with the correct option letter and the full option text.",D.
+videomarathon_00882358,ego4d/fb9e3ced-f2d6-46fa-9e8e-a60579e00911.mp4,https://ego4d-data.org/,spatiality/spatial-reasoning/mc,spatiality,"What does the arrangement of tools and parts around the car engine in the fifth clip (01:20-01:50) suggest?
+Options:
+A. The mechanic has abandoned the repair.
+B. The workspace is not suitable for repair work.
+C. The repair process is nearing completion.
+D. The mechanic has just started the repair.
+Your answer should consist of the letter and the corresponding full option.",C. The repair process is nearing completion.,"You are answering a video question.
+Question: What does the arrangement of tools and parts around the car engine in the fifth clip (01:20-01:50) suggest?
+Options:
+A. The mechanic has abandoned the repair.
+B. The workspace is not suitable for repair work.
+C. The repair process is nearing completion.
+D. The mechanic has just started the repair.
+Your answer should consist of the letter and the corresponding full option.
+Answer with the correct option letter and the full option text.",C. The repair process is nearing completion.
+videomarathon_00406701,panda/ue9L2-JVQT0.mp4,https://www.youtube.com/watch?v=ue9L2-JVQT0,temporality/temporal-order/mc,temporality,"Which event occurs after the rooftop ceremony?
+Options:
+A. The boat ride
+B. The aquarium visit
+C. The market scene
+D. The soccer match
+Please write your answer as the letter and its corresponding full option.",D. The soccer match,"You are answering a video question.
+Question: Which event occurs after the rooftop ceremony?
+Options:
+A. The boat ride
+B. The aquarium visit
+C. The market scene
+D. The soccer match
+Please write your answer as the letter and its corresponding full option.
+Answer with the correct option letter and the full option text.",D. The soccer match
+videomarathon_03096751,panda/1JxmLcNtGV8.mp4,https://www.youtube.com/watch?v=1JxmLcNtGV8,event/event-sequencing/mc,event,"In what order do the events related to the man's connection with nature unfold?
+Options:
+A. He discusses the garden, picks fruit, interacts with a bird's nest, and feeds a bird.
+B. He feeds a bird, picks fruit, interacts with a bird's nest, and discusses the garden.
+C. He interacts with a bird's nest, discusses the garden, picks fruit, and feeds a bird.
+D. He picks fruit, interacts with a bird's nest, feeds a bird, and discusses the garden.
+Ensure your answer includes both the letter and the full option in order.","D. He picks fruit, interacts with a bird's nest, feeds a bird, and discusses the garden.","You are answering a video question.
+Question: In what order do the events related to the man's connection with nature unfold?
+Options:
+A. He discusses the garden, picks fruit, interacts with a bird's nest, and feeds a bird.
+B. He feeds a bird, picks fruit, interacts with a bird's nest, and discusses the garden.
+C. He interacts with a bird's nest, discusses the garden, picks fruit, and feeds a bird.
+D. He picks fruit, interacts with a bird's nest, feeds a bird, and discusses the garden.
+Ensure your answer includes both the letter and the full option in order.
+Answer with the correct option letter and the full option text.","D. He picks fruit, interacts with a bird's nest, feeds a bird, and discusses the garden."
+videomarathon_01506774,panda/Gkw1SYIHsN4.mp4,https://www.youtube.com/watch?v=Gkw1SYIHsN4,object/object-attribute/mc,object,"What design is on the black notebook the woman holds?
+Options:
+A. Red pumpkins.
+B. Black bats.
+C. White skulls.
+D. Blue ghosts.
+Please reply solely with the letter of the correct answer.",C.,"You are answering a video question.
+Question: What design is on the black notebook the woman holds?
+Options:
+A. Red pumpkins.
+B. Black bats.
+C. White skulls.
+D. Blue ghosts.
+Please reply solely with the letter of the correct answer.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_02188867,activitynet/v_pMHaNlUQb9s.mp4,https://www.youtube.com/watch?v=pMHaNlUQb9s,action/action-sequence/mc,action,"Which event happens after the camera pans around the shipwreck in the 00:40-01:10 clip?
+Options:
+A. The camera focuses on the surrounding marine life.
+B. The camera captures the transition from land to sea.
+C. The divers explore the shipwreck's deck.
+D. The diver swims through the shipwreck's interior.
+Please answer by stating the letter first, followed by the complete option.",D. The diver swims through the shipwreck's interior.,"You are answering a video question.
+Question: Which event happens after the camera pans around the shipwreck in the 00:40-01:10 clip?
+Options:
+A. The camera focuses on the surrounding marine life.
+B. The camera captures the transition from land to sea.
+C. The divers explore the shipwreck's deck.
+D. The diver swims through the shipwreck's interior.
+Please answer by stating the letter first, followed by the complete option.
+Answer with the correct option letter and the full option text.",D. The diver swims through the shipwreck's interior.
+videomarathon_03073757,ego4d/9b9ed51e-37a0-43bd-82fc-32bbe702751a.mp4,https://ego4d-data.org/,event/key-events-extraction/mc,event,"Which objects did the individual show particular interest in during the packing process?
+Options:
+A. A suitcase and a pair of scissors.
+B. An Adidas box and a pair of scissors.
+C. A pair of scissors and a decorative pillow.
+D. An Adidas box and a decorative pillow.
+Your reply must be solely the letter corresponding to the correct answer.",B.,"You are answering a video question.
+Question: Which objects did the individual show particular interest in during the packing process?
+Options:
+A. A suitcase and a pair of scissors.
+B. An Adidas box and a pair of scissors.
+C. A pair of scissors and a decorative pillow.
+D. An Adidas box and a decorative pillow.
+Your reply must be solely the letter corresponding to the correct answer.
+Answer with the correct option letter and the full option text.",B.
+videomarathon_02870274,panda/Nj93ucsC264.mp4,https://www.youtube.com/watch?v=Nj93ucsC264,scene/scene-transition/mc,scene,"Which setting does the video transition to after the initial studio scene?
+Options:
+A. An outdoor park.
+B. A concert stage.
+C. A retail store.
+D. A cozy room with wooden walls and a red rug.
+Answer using the letter and the entire corresponding option.",D. A cozy room with wooden walls and a red rug.,"You are answering a video question.
+Question: Which setting does the video transition to after the initial studio scene?
+Options:
+A. An outdoor park.
+B. A concert stage.
+C. A retail store.
+D. A cozy room with wooden walls and a red rug.
+Answer using the letter and the entire corresponding option.
+Answer with the correct option letter and the full option text.",D. A cozy room with wooden walls and a red rug.
+videomarathon_00852280,ego4d/281a7f2e-74e0-45b8-b0ca-6f03b58ac6d9.mp4,https://ego4d-data.org/,spatiality/spatial-perception/mc,spatiality,"What is the position of the person relative to the lawn mower in the third clip?
+Options:
+A. To the left of the lawn mower.
+B. Behind the lawn mower.
+C. Near the lawn mower.
+D. In front of the lawn mower.
+Kindly respond with just the letter representing the correct answer.",C.,"You are answering a video question.
+Question: What is the position of the person relative to the lawn mower in the third clip?
+Options:
+A. To the left of the lawn mower.
+B. Behind the lawn mower.
+C. Near the lawn mower.
+D. In front of the lawn mower.
+Kindly respond with just the letter representing the correct answer.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_01652375,panda/ucqloBVS2mA.mp4,https://www.youtube.com/watch?v=ucqloBVS2mA,object/object-existence/mc,object,"Is a green screen present in the film set scene?
+Options:
+A. Yes, it is off to the side.
+B. No, there is no green screen.
+C. Yes, it is behind the actors.
+D. Yes, but it is folded.
+Your reply should be solely the letter of the correct answer.",C.,"You are answering a video question.
+Question: Is a green screen present in the film set scene?
+Options:
+A. Yes, it is off to the side.
+B. No, there is no green screen.
+C. Yes, it is behind the actors.
+D. Yes, but it is folded.
+Your reply should be solely the letter of the correct answer.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_03098147,panda/205q9Xa2Qng.mp4,https://www.youtube.com/watch?v=205q9Xa2Qng,event/event-sequencing/mc,event,"In what order does the man explore the different environments in the video?
+Options:
+A. Park -> Garden -> Urban Setting -> Historical Site
+B. Urban Setting -> Garden -> Park -> Historical Site
+C. Garden -> Park -> Historical Site -> Urban Setting
+D. Historical Site -> Garden -> Park -> Urban Setting
+Kindly provide your answer using only the letter that marks the correct option.",C.,"You are answering a video question.
+Question: In what order does the man explore the different environments in the video?
+Options:
+A. Park -> Garden -> Urban Setting -> Historical Site
+B. Urban Setting -> Garden -> Park -> Historical Site
+C. Garden -> Park -> Historical Site -> Urban Setting
+D. Historical Site -> Garden -> Park -> Urban Setting
+Kindly provide your answer using only the letter that marks the correct option.
+Answer with the correct option letter and the full option text.",C.
+videomarathon_01212602,ego4d/0d45df6a-e26d-44ef-a327-c1ca93288dba.mp4,https://ego4d-data.org/,object/object-attribute/mc,object,"What is the primary function of the weed wacker as described in the video?
+Options:
+A. To trim grass and weeds
+B. To water plants
+C. To dig holes
+D. To cut down trees
+Your reply must be solely the letter corresponding to the correct answer.",A.,"You are answering a video question.
+Question: What is the primary function of the weed wacker as described in the video?
+Options:
+A. To trim grass and weeds
+B. To water plants
+C. To dig holes
+D. To cut down trees
+Your reply must be solely the letter corresponding to the correct answer.
+Answer with the correct option letter and the full option text.",A.
+videomarathon_00845958,activitynet/v_s24-UW2mnjM.mp4,https://www.youtube.com/watch?v=s24-UW2mnjM,spatiality/spatial-perception/mc,spatiality,"What is the direction of the rollerblader's movement relative to the camera in the fourth clip?
+Options:
+A. From far to near.
+B. From right to left.
+C. From near to far.
+D. From left to right.
+Your reply should be solely the letter of the correct answer.",A.,"You are answering a video question.
+Question: What is the direction of the rollerblader's movement relative to the camera in the fourth clip?
+Options:
+A. From far to near.
+B. From right to left.
+C. From near to far.
+D. From left to right.
+Your reply should be solely the letter of the correct answer.
+Answer with the correct option letter and the full option text.",A.
+videomarathon_00322713,panda/NYe2o-R_5SU.mp4,https://www.youtube.com/watch?v=NYe2o-R_5SU,temporality/temporal-perception/mc,temporality,"What is the player doing during the climax of the video?
+Options:
+A. Constructing new facilities.
+B. Engaging in fierce combat and achieving victory.
+C. Selecting preferences for the next match.
+D. Managing resources and exploring the map.
+Your reply must be solely the letter corresponding to the correct answer.",B.,"You are answering a video question.
+Question: What is the player doing during the climax of the video?
+Options:
+A. Constructing new facilities.
+B. Engaging in fierce combat and achieving victory.
+C. Selecting preferences for the next match.
+D. Managing resources and exploring the map.
+Your reply must be solely the letter corresponding to the correct answer.
+Answer with the correct option letter and the full option text.",B.
+videomarathon_02194579,ego4d/0aec8adc-a65a-468e-93d3-253047a7ef90.mp4,https://ego4d-data.org/,action/action-reasoning/mc,action,"Why does the logger refuel the chainsaw before cutting the tree?
+Options:
+A. To transport logs more efficiently
+B. To ensure the chainsaw has enough fuel for the task
+C. To prepare for climbing the tree
+D. To trim branches more effectively
+Your reply should include only the letter that marks the correct answer.",B.,"You are answering a video question.
+Question: Why does the logger refuel the chainsaw before cutting the tree?
+Options:
+A. To transport logs more efficiently
+B. To ensure the chainsaw has enough fuel for the task
+C. To prepare for climbing the tree
+D. To trim branches more effectively
+Your reply should include only the letter that marks the correct answer.
+Answer with the correct option letter and the full option text.",B.
+videomarathon_03095848,panda/13Mj8DrO8K4.mp4,https://www.youtube.com/watch?v=13Mj8DrO8K4,event/event-sequencing/mc,event,"In what order are the key events presented in the video about the pandemic's impact on the beauty industry?
+Options:
+A. Application of beauty products, anchor introduces the topic, close-up of Bitcoin coin, news conference.
+B. Anchor introduces the topic, close-up of Bitcoin coin, application of beauty products, news conference.
+C. News conference, anchor introduces the topic, application of beauty products, close-up of Bitcoin coin.
+D. Anchor introduces the topic, application of beauty products, close-up of Bitcoin coin, news conference.
+Kindly respond with only the single letter that identifies the correct answer.",D.,"You are answering a video question.
+Question: In what order are the key events presented in the video about the pandemic's impact on the beauty industry?
+Options:
+A. Application of beauty products, anchor introduces the topic, close-up of Bitcoin coin, news conference.
+B. Anchor introduces the topic, close-up of Bitcoin coin, application of beauty products, news conference.
+C. News conference, anchor introduces the topic, application of beauty products, close-up of Bitcoin coin.
+D. Anchor introduces the topic, application of beauty products, close-up of Bitcoin coin, news conference.
+Kindly respond with only the single letter that identifies the correct answer.
+Answer with the correct option letter and the full option text.",D.
+videomarathon_00089170,ego4d/9ccf19c7-122e-4edc-abae-10ed33d10cca.mp4,https://ego4d-data.org/,temporality/temporal-perception/mc,temporality,"What transition is highlighted in the clip from 01:40-02:10?
+Options:
+A. From the living room to the kitchen
+B. From the kitchen to the dining area
+C. From the bedroom to the bathroom
+D. From the garden to the living room
+Indicate your choice by stating the letter and the full option.",A. From the living room to the kitchen,"You are answering a video question.
+Question: What transition is highlighted in the clip from 01:40-02:10?
+Options:
+A. From the living room to the kitchen
+B. From the kitchen to the dining area
+C. From the bedroom to the bathroom
+D. From the garden to the living room
+Indicate your choice by stating the letter and the full option.
+Answer with the correct option letter and the full option text.",A. From the living room to the kitchen
+videomarathon_01378455,panda/1_xfMtFq84E.mp4,https://www.youtube.com/watch?v=1_xfMtFq84E,object/object-reasoning/mc,object,"Why does the person use concrete blocks in the evaporator setup?
+Options:
+A. To cool the sap
+B. To decorate the area
+C. To create a stable and heat-resistant base
+D. To collect snow
+Your response should include the letter and the full option.",C. To create a stable and heat-resistant base,"You are answering a video question.
+Question: Why does the person use concrete blocks in the evaporator setup?
+Options:
+A. To cool the sap
+B. To decorate the area
+C. To create a stable and heat-resistant base
+D. To collect snow
+Your response should include the letter and the full option.
+Answer with the correct option letter and the full option text.",C. To create a stable and heat-resistant base

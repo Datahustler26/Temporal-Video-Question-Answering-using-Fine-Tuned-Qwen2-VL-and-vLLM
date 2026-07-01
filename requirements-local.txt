@@ -1,0 +1,8 @@
+# Dependencies for local dataset preparation and video utilities
+# This avoids vLLM, torch, and bitsandbytes which are difficult to install on Windows/macOS.
+datasets
+pandas
+numpy
+opencv-python
+scikit-learn
+pillow

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+*.log
+*.csv
+*.pt
+*.bin
+*.safetensors
+.venv/
+venv/
+.idea/
+.DS_Store
+temporal_video_qa/
+temporal_video_qa.zip
+
